@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glimmer Reef — an arcade game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hud">
+    <div id="lives" class="hud-side" aria-label="lives"></div>
+    <div id="score-box">
+      <div id="score-label">SCORE</div>
+      <div id="score">0</div>
+      <div id="combo"></div>
+    </div>
+    <div id="wave-box" class="hud-side">
+      <div id="wave-label">WAVE</div>
+      <div id="wave">1</div>
+    </div>
+  </div>
+  <div id="overlay"></div>
+  <div id="hint">ARROWS / WASD or MOUSE to swim &nbsp;·&nbsp; eat glowing orbs &nbsp;·&nbsp; dodge the urchins</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
